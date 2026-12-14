@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Chandan Sah — QA Portfolio
 
 Plain HTML, CSS and JavaScript. No build step, no dependencies (fonts load from Google Fonts).
@@ -14,3 +15,7 @@ Plain HTML, CSS and JavaScript. No build step, no dependencies (fonts load from 
 
 ## Before you publish
 In `index.html`, replace `https://github.com/yourusername/personal-portfolio` with your real repository link.
+=======
+# Portfolio
+Personal portfolio
+>>>>>>> d91593973b28a55b86e13a59ffe072bb42ba00f1
